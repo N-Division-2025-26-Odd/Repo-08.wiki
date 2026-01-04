@@ -17,17 +17,17 @@ Length = 9.5 cm
 Breadth = 3 cm
 Height = 8 cm
 
-  ### foam Board Calculations
+  ### Foam Board Calculations
 
 Thickness of Board:0.5 cm
 
 Volume of Board:
-V = 60 \times 62 \times 0.5 = 1860m^3
-v=0.00186m^3
+V = 60 * 62 * 0.5 = 1860 m^3
+v=0.00186 m^3
 
  Mass of Foam Board
-M_{board} = 0.00186 \times 160
-M_{board}=0.298KG
+M_{board} = 0.00186 * 160
+M_{board}=0.298 KG
 
 ### Stepper holder calculations
 
@@ -50,19 +50,19 @@ Thickness:
 t=2.5
 
 Volume of Nylon Rod
-60cm^3=0.00006m^3
+60 cm^3=0.00006 m^3
 
 Mass of Nylon Rod
 Material: Nylon 6/6
 Density:
 \rho = 1150 \ kg/m^3 
-Mass(m)=69g
-m=0.069kg
+Mass(m)=69 g
+m=0.069 kg
 
 Embedded Energy of Nylon Rod
-Embedded Energy:120MJ/kg
+Embedded Energy:120 MJ/kg
 
 
 Total Embedded Energy
-0.069kg×120MJ/kg=8.28MJ
+0.069 kg × 120 MJ/kg=8.28 MJ
 
